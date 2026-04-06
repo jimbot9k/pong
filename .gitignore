@@ -1,0 +1,14 @@
+# .NET / Rider Junk
+[Bb]in/
+[Oo]bj/
+.idea/
+*.user
+
+# MonoGame Content Pipeline
+content/bin/
+content/obj/
+.mg/
+
+# Linux Specifics
+.DS_Store
+*.swp
